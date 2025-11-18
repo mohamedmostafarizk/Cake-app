@@ -1,0 +1,8 @@
+flutter_native_splash:
+  # ios & android below 12
+  color: "#D2D0D4"
+  image: asset/images/Group29.png
+
+  android_12:
+    color: "#D2D0D4"
+    image: asset/images/Group29.png
